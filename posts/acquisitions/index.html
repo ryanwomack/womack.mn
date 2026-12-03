@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="HandheldFriendly" content="True">
+    <meta name="MobileOptimized" content="320">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="no-referrer">
+    <meta name="description" content="">
+
+    
+
+    <title>
+      
+      
+         Acquisitions 
+      
+    </title>
+    <link rel="canonical" href="https://womack.mn/posts/acquisitions/">
+
+    <style>
+  * {
+    border:0;
+    font:inherit;
+    font-size:100%;
+    vertical-align:baseline;
+    margin:0;
+    padding:0;
+    color: black;
+    text-decoration-skip: ink;
+  }
+
+  body {
+    font-family:'Open Sans', 'Myriad Pro', Myriad, sans-serif;
+    font-size:17px;
+    line-height:160%;
+    color:#1d1313;
+    max-width:700px;
+    margin:auto;
+  }
+
+  p {
+    margin: 20px 0;
+  }
+
+  a img {
+    border:none;
+  }
+
+  img {
+    margin: 10px auto 10px auto;
+    max-width: 100%;
+    display: block;
+  }
+
+  .left-justify { float: left; }
+  .right-justify { float:right; }
+
+  pre, code {
+    font: 12px Consolas, "Liberation Mono", Menlo, Courier, monospace;
+    background-color: #f7f7f7;
+  }
+
+  code {
+    font-size: 12px;
+    padding: 4px;
+  }
+
+  pre {
+    margin-top: 0;
+    margin-bottom: 16px;
+    word-wrap: normal;
+    padding: 16px;
+    overflow: auto;
+    font-size: 85%;
+    line-height: 1.45;
+  }
+
+  pre>code {
+    padding: 0;
+    margin: 0;
+    font-size: 100%;
+    word-break: normal;
+    white-space: pre;
+    background: transparent;
+    border: 0;
+  }
+
+  pre code {
+    display: inline;
+    padding: 0;
+    margin: 0;
+    overflow: visible;
+    line-height: inherit;
+    word-wrap: normal;
+    background-color: transparent;
+    border: 0;
+  }
+
+  pre code::before,
+  pre code::after {
+    content: normal;
+  }
+
+  em,q,em,dfn {
+    font-style:italic;
+  }
+
+  .sans,html .gist .gist-file .gist-meta {
+    font-family:"Open Sans","Myriad Pro",Myriad,sans-serif;
+  }
+
+  .mono,pre,code,tt,p code,li code {
+    font-family:Menlo,Monaco,"Andale Mono","lucida console","Courier New",monospace;
+  }
+
+  .heading,.serif,h1,h2,h3 {
+    font-family:"Old Standard TT",serif;
+  }
+
+  strong {
+    font-weight:600;
+  }
+
+  q:before {
+    content:"\201C";
+  }
+
+  q:after {
+    content:"\201D";
+  }
+
+  del,s {
+    text-decoration:line-through;
+  }
+
+  blockquote {
+    font-family:"Old Standard TT",serif;
+    text-align:center;
+    padding:50px;
+  }
+
+  blockquote p {
+    display:inline-block;
+    font-style:italic;
+  }
+
+  blockquote:before,blockquote:after {
+    font-family:"Old Standard TT",serif;
+    content:'\201C';
+    font-size:35px;
+    color:#403c3b;
+  }
+
+  blockquote:after {
+    content:'\201D';
+  }
+
+  hr {
+    width:40%;
+    height: 1px;
+    background:#403c3b;
+    margin: 25px auto;
+  }
+
+  h1 {
+    font-size:35px;
+  }
+
+  h2 {
+    font-size:28px;
+  }
+
+  h3 {
+    font-size:22px;
+    margin-top:18px;
+  }
+
+  h1 a,h2 a,h3 a {
+    text-decoration:none;
+  }
+
+  h1,h2 {
+    margin-top:28px;
+  }
+
+  #sub-header, .date {
+    color:#403c3b;
+    font-size:13px;
+  }
+
+  #sub-header {
+    margin: 0 4px;
+  }
+
+  #nav h1 a {
+    font-size:35px;
+    color:#1d1313;
+    line-height:120%;
+  }
+
+  .posts_listing a,#nav a {
+    text-decoration: none;
+  }
+
+  li {
+    margin-left: 20px;
+  }
+
+  ul li {
+    margin-left: 5px;
+  }
+
+  ul li {
+    list-style-type: none;
+  }
+  ul li:before {
+    content:"\00BB \0020";
+  }
+
+  #nav ul li:before, .posts_listing li:before {
+    content:'';
+    margin-right:0;
+  }
+
+  #content {
+    text-align:left;
+    width:100%;
+    font-size:15px;
+    padding:60px 0 80px;
+  }
+
+  #content h1,#content h2 {
+    margin-bottom:5px;
+  }
+
+  #content h2 {
+    font-size:25px;
+  }
+
+  #content .entry-content {
+    margin-top:15px;
+  }
+
+  #content .date {
+    margin-left:3px;
+  }
+
+  #content h1 {
+    font-size:30px;
+  }
+
+  .highlight {
+    margin: 10px 0;
+  }
+
+  .posts_listing {
+    margin:0 0 50px;
+  }
+
+  .posts_listing li {
+    margin:0 0 25px 15px;
+  }
+
+  .posts_listing li a:hover,#nav a:hover {
+    text-decoration: underline;
+  }
+
+  #nav {
+    text-align:center;
+    position:static;
+    margin-top:60px;
+  }
+
+  #nav ul {
+    display: table;
+    margin: 8px auto 0 auto;
+  }
+
+  #nav li {
+    list-style-type:none;
+    display:table-cell;
+    font-size:15px;
+    padding: 0 20px;
+  }
+
+  #links {
+    display: flex;
+    justify-content: space-between;
+    margin: 50px 0 0 0;
+  }
+
+  #links :nth-child(1) {
+    margin-right:0.5em;;
+  }
+
+  #links :nth-child(2) {
+    margin-left:0.5em;;
+  }
+
+  #not-found {
+    text-align: center;
+  }
+
+  #not-found a {
+    font-family:"Old Standard TT",serif;
+    font-size: 200px;
+    text-decoration: none;
+    display: inline-block;
+    padding-top: 225px;
+  }
+
+  @media (max-width: 750px) {
+    body {
+      padding-left:20px;
+      padding-right:20px;
+    }
+
+    #nav h1 a {
+      font-size:28px;
+    }
+
+    #nav li {
+      font-size:13px;
+      padding: 0 15px;
+    }
+
+    #content {
+      margin-top:0;
+      padding-top:50px;
+      font-size:14px;
+    }
+
+    #content h1 {
+      font-size:25px;
+    }
+
+    #content h2 {
+      font-size:22px;
+    }
+
+    .posts_listing li div {
+      font-size:12px;
+    }
+  }
+
+  @media (max-width: 400px) {
+    body {
+      padding-left:20px;
+      padding-right:20px;
+    }
+
+    #nav h1 a {
+      font-size:22px;
+    }
+
+    #nav li {
+      font-size:12px;
+      padding: 0 10px;
+    }
+
+    #content {
+      margin-top:0;
+      padding-top:20px;
+      font-size:12px;
+    }
+
+    #content h1 {
+      font-size:20px;
+    }
+
+    #content h2 {
+      font-size:18px;
+    }
+
+    .posts_listing li div{
+      font-size:12px;
+    }
+  }
+
+  @media (prefers-color-scheme: dark) {
+    *, #nav h1 a {
+      color: #FDFDFD;
+    }
+
+    body {
+      background: #121212;
+    }
+
+    pre, code {
+      background-color: #262626;
+    }
+
+    #sub-header, .date {
+      color: #BABABA;
+    }
+
+    hr {
+      background: #EBEBEB;
+    }
+  }
+  
+</style>
+
+
+    </head>
+
+  <body>
+    <section id=nav>
+      <h1><a class="h-card" href="https://womack.mn/">WOMACK.MN</a></h1>
+      <ul>
+        
+          <li><a href="https://womack.mn/about/">about</a></li>
+        
+          <li><a href="https://womack.mn/posts/">thoughts and dreams</a></li>
+        
+          <li><a href="https://womack.mn/writing/">writing</a></li>
+        
+      </ul>
+      <ul>
+	<li><a href="https://womack.mn/">English</a></li>
+	<li><a href="https://womack.mn/mn/">Монгол</a></li>
+      </ul>
+    </section>
+
+
+<section id=content>
+  <h1> Acquisitions </h1>
+
+  <div id=date>
+    <time>2026-12-02</time>
+  </div>
+
+  <div class="entry-content">
+    <p>I had a delightful conversation recently over tofu that opened a window on an aspect of my life that has not been touched upon in these posts before. Still under the influence of the previously referred to <a href="https://womack.mn/posts/quartet/">influential person</a>, I have been trying to share more with others, which has opened a door to more literature to read and personal development, among other things.</p>
+<p>Here, I would like to zoom in on the backstory of the physical volumes that are remaining on my shelves. When I was in graduate school, in the first wave of my bibliomania, metamorphosing slowly into <a href="https://www.penguinrandomhouse.com/books/714768/bibliophobia-by-sarah-chihaya/">Bibliophobia</a> over time, I wrote out a little notebook cataloging the 1,000 or more volumes of my incipient collection. One thousand books sounds like a lot, but these were acquired via my continuing predilection for haunting used bookstores stacked with piles of ejecta from intellectual trends past, like strata in the sediment of a desert canyon. A few of my volumes still contain the faint traces of this period, indecipherable to the uninitiated. I had my own classification system, and was looking forward to a career in libraries to help me elaborate my intellectual life into a more tangible form.</p>
+<p>Fast forward through a decade of real life, and many of the books read for curiosity or conspicuous display could no longer be lugged across the country in heavy boxes. My initial 1,000 books project had slowly but steadily evaporated into a smaller residue of significant works. Now, I have set a target of 120 books, one a month over ten years, to represent the most important works across my lifespan, the ones that I would want to take to a desert island, or to surround me in a hospice as I wheeze my final breaths.</p>
+<p>That is all by way of introduction. My goal here is to start a small occasional series to discuss the acquisitions history of the works landing in my highly selective final 120 volumes.</p>
+<p>I am starting with Yukio Mishima, and his <em>Sea of Fertility</em> trilogy.</p>
+<p>I am not quite sure when I first read these, but it was in college or very nearly after. The first Asian author I&rsquo;d ever read, surely, and what an author to start with!</p>
+<p>I have had, over time, four distinct sets of the <em>Sea of Fertility</em>. I started with basic mass market paperbacks, and later saw the matching paperback set from Vintage, with their classy yet accessible minimalist covers. That was the UK edition, so I made sure to order those.</p>
+<p>The hardcovers of the original translations of the tetralogy have never reissued since the early 70s, but I used to wander up into the (then) Kilmer Library stacks to pay a visit to that version resting on the shelves there. Many of my inspirations have come from the battered and ugly library versions of works, that despite everything, retain their essence. A Platonic ideal of its own. Having these volumes in mind, later, as I continued to reread Mishima, I located a cheap but slightly battered set of the harcovers, seeking something more permanent.</p>
+<p>Now, having read the <em>Sea of Fertility</em> several times and purchased it three times over, when I saw a pristine, undamaged complete set for $200! in Amherst&rsquo;s <a href="https://www.greymatterbooks.com/">Grey Matter Books</a>, I was torn. I worried, since I do not as a rule pay that much for books. But here was one of the most influential works of my early influential formation, in a set with complete clean dust jackets, externally beautiful. What would Mishima have done? Preserving external beauty would have been worth any price to him. And so, after some pacing back and forth, going to the car to think it over, then going back in, I bought the set. In the end I knew I would regret, or at least would remember for the rest of my life, that I had seen a pristine set of Mishima on the shelf and passed it by, and went in to buy for $200 ($50 per book for otherwise ordinary used books) the set of Mishima. There is only one other instance, which I will describe in a future post, when I spent so much on books all at once.</p>
+<p>And it was the right decision. These books remain important to me, seminal in their own peculiar way (because Mishima is fucking peculiar) in their influence on me. And I am glad.</p>
+<p>So four (4!) of my final 120 books are this clean set of Mishima. Since somehow hardcover editions of this work in English have never been reissued, so I do think it is important for me to have. At $6.95 or $7.95 in early 1970s, a price which would substantial today (basically about $50 adjusted for inflation), these works have all of these luxurious features that are not longer found in most modern hardback English language fiction. Smyth-sewn bindings, full-fabric covered covers, weird 70s graphics on the slipcovers, the whole shebang smacks of bygone luxury.</p>
+<p>Other posts will discuss the intellectual content of Mishima and other texts, but high-end intellectual content married with tasteful and aesthetic physical packaging is its own kind of special, not only in books.</p>
+
+  </div>
+
+  <div id=links>
+    
+      <a class="basic-alignment left" href="https://womack.mn/posts/rice_balls/">&laquo; Les Rice Balls de Yukio Mishima et les miennes</a>
+    
+    
+  </div>
+</section>
+
+        </div>
+
+      </div>
+
+      <div id="footer">
+	<p>Хэрвээ чи сурахаар шулуудсан бол,</br>
+	   хэн ч чамайг зогсоож чадахгүй</p>
+        <p>Copyright 2026 by Ryan Womack, all rights reserved</p>
+      </div>
+    </div>
+    </br>
+        </br>
+            </br>
+                </br>
+                    </br>
+                        </br>
+  </body>
+</html>
+
