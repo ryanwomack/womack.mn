@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="HandheldFriendly" content="True">
+    <meta name="MobileOptimized" content="320">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="no-referrer">
+    <meta name="description" content="">
+
+    
+
+    <title>
+      
+      
+         unfinished conversations 
+      
+    </title>
+    <link rel="canonical" href="https://womack.mn/posts/unfinished_conversations/">
+
+    <style>
+  * {
+    border:0;
+    font:inherit;
+    font-size:100%;
+    vertical-align:baseline;
+    margin:0;
+    padding:0;
+    color: black;
+    text-decoration-skip: ink;
+  }
+
+  body {
+    font-family:'Open Sans', 'Myriad Pro', Myriad, sans-serif;
+    font-size:17px;
+    line-height:160%;
+    color:#1d1313;
+    max-width:700px;
+    margin:auto;
+  }
+
+  p {
+    margin: 20px 0;
+  }
+
+  a img {
+    border:none;
+  }
+
+  img {
+    margin: 10px auto 10px auto;
+    max-width: 100%;
+    display: block;
+  }
+
+  .left-justify { float: left; }
+  .right-justify { float:right; }
+
+  pre, code {
+    font: 12px Consolas, "Liberation Mono", Menlo, Courier, monospace;
+    background-color: #f7f7f7;
+  }
+
+  code {
+    font-size: 12px;
+    padding: 4px;
+  }
+
+  pre {
+    margin-top: 0;
+    margin-bottom: 16px;
+    word-wrap: normal;
+    padding: 16px;
+    overflow: auto;
+    font-size: 85%;
+    line-height: 1.45;
+  }
+
+  pre>code {
+    padding: 0;
+    margin: 0;
+    font-size: 100%;
+    word-break: normal;
+    white-space: pre;
+    background: transparent;
+    border: 0;
+  }
+
+  pre code {
+    display: inline;
+    padding: 0;
+    margin: 0;
+    overflow: visible;
+    line-height: inherit;
+    word-wrap: normal;
+    background-color: transparent;
+    border: 0;
+  }
+
+  pre code::before,
+  pre code::after {
+    content: normal;
+  }
+
+  em,q,em,dfn {
+    font-style:italic;
+  }
+
+  .sans,html .gist .gist-file .gist-meta {
+    font-family:"Open Sans","Myriad Pro",Myriad,sans-serif;
+  }
+
+  .mono,pre,code,tt,p code,li code {
+    font-family:Menlo,Monaco,"Andale Mono","lucida console","Courier New",monospace;
+  }
+
+  .heading,.serif,h1,h2,h3 {
+    font-family:"Old Standard TT",serif;
+  }
+
+  strong {
+    font-weight:600;
+  }
+
+  q:before {
+    content:"\201C";
+  }
+
+  q:after {
+    content:"\201D";
+  }
+
+  del,s {
+    text-decoration:line-through;
+  }
+
+  blockquote {
+    font-family:"Old Standard TT",serif;
+    text-align:center;
+    padding:50px;
+  }
+
+  blockquote p {
+    display:inline-block;
+    font-style:italic;
+  }
+
+  blockquote:before,blockquote:after {
+    font-family:"Old Standard TT",serif;
+    content:'\201C';
+    font-size:35px;
+    color:#403c3b;
+  }
+
+  blockquote:after {
+    content:'\201D';
+  }
+
+  hr {
+    width:40%;
+    height: 1px;
+    background:#403c3b;
+    margin: 25px auto;
+  }
+
+  h1 {
+    font-size:35px;
+  }
+
+  h2 {
+    font-size:28px;
+  }
+
+  h3 {
+    font-size:22px;
+    margin-top:18px;
+  }
+
+  h1 a,h2 a,h3 a {
+    text-decoration:none;
+  }
+
+  h1,h2 {
+    margin-top:28px;
+  }
+
+  #sub-header, .date {
+    color:#403c3b;
+    font-size:13px;
+  }
+
+  #sub-header {
+    margin: 0 4px;
+  }
+
+  #nav h1 a {
+    font-size:35px;
+    color:#1d1313;
+    line-height:120%;
+  }
+
+  .posts_listing a,#nav a {
+    text-decoration: none;
+  }
+
+  li {
+    margin-left: 20px;
+  }
+
+  ul li {
+    margin-left: 5px;
+  }
+
+  ul li {
+    list-style-type: none;
+  }
+  ul li:before {
+    content:"\00BB \0020";
+  }
+
+  #nav ul li:before, .posts_listing li:before {
+    content:'';
+    margin-right:0;
+  }
+
+  #content {
+    text-align:left;
+    width:100%;
+    font-size:15px;
+    padding:60px 0 80px;
+  }
+
+  #content h1,#content h2 {
+    margin-bottom:5px;
+  }
+
+  #content h2 {
+    font-size:25px;
+  }
+
+  #content .entry-content {
+    margin-top:15px;
+  }
+
+  #content .date {
+    margin-left:3px;
+  }
+
+  #content h1 {
+    font-size:30px;
+  }
+
+  .highlight {
+    margin: 10px 0;
+  }
+
+  .posts_listing {
+    margin:0 0 50px;
+  }
+
+  .posts_listing li {
+    margin:0 0 25px 15px;
+  }
+
+  .posts_listing li a:hover,#nav a:hover {
+    text-decoration: underline;
+  }
+
+  #nav {
+    text-align:center;
+    position:static;
+    margin-top:60px;
+  }
+
+  #nav ul {
+    display: table;
+    margin: 8px auto 0 auto;
+  }
+
+  #nav li {
+    list-style-type:none;
+    display:table-cell;
+    font-size:15px;
+    padding: 0 20px;
+  }
+
+  #links {
+    display: flex;
+    justify-content: space-between;
+    margin: 50px 0 0 0;
+  }
+
+  #links :nth-child(1) {
+    margin-right:0.5em;;
+  }
+
+  #links :nth-child(2) {
+    margin-left:0.5em;;
+  }
+
+  #not-found {
+    text-align: center;
+  }
+
+  #not-found a {
+    font-family:"Old Standard TT",serif;
+    font-size: 200px;
+    text-decoration: none;
+    display: inline-block;
+    padding-top: 225px;
+  }
+
+  @media (max-width: 750px) {
+    body {
+      padding-left:20px;
+      padding-right:20px;
+    }
+
+    #nav h1 a {
+      font-size:28px;
+    }
+
+    #nav li {
+      font-size:13px;
+      padding: 0 15px;
+    }
+
+    #content {
+      margin-top:0;
+      padding-top:50px;
+      font-size:14px;
+    }
+
+    #content h1 {
+      font-size:25px;
+    }
+
+    #content h2 {
+      font-size:22px;
+    }
+
+    .posts_listing li div {
+      font-size:12px;
+    }
+  }
+
+  @media (max-width: 400px) {
+    body {
+      padding-left:20px;
+      padding-right:20px;
+    }
+
+    #nav h1 a {
+      font-size:22px;
+    }
+
+    #nav li {
+      font-size:12px;
+      padding: 0 10px;
+    }
+
+    #content {
+      margin-top:0;
+      padding-top:20px;
+      font-size:12px;
+    }
+
+    #content h1 {
+      font-size:20px;
+    }
+
+    #content h2 {
+      font-size:18px;
+    }
+
+    .posts_listing li div{
+      font-size:12px;
+    }
+  }
+
+  @media (prefers-color-scheme: dark) {
+    *, #nav h1 a {
+      color: #FDFDFD;
+    }
+
+    body {
+      background: #121212;
+    }
+
+    pre, code {
+      background-color: #262626;
+    }
+
+    #sub-header, .date {
+      color: #BABABA;
+    }
+
+    hr {
+      background: #EBEBEB;
+    }
+  }
+  
+</style>
+
+
+    </head>
+
+  <body>
+    <section id=nav>
+      <h1><a class="h-card" href="https://womack.mn/">WOMACK.MN</a></h1>
+      <ul>
+        
+          <li><a href="https://womack.mn/about/">about</a></li>
+        
+          <li><a href="https://womack.mn/posts/">thoughts and dreams</a></li>
+        
+          <li><a href="https://womack.mn/writing/">writing</a></li>
+        
+      </ul>
+      <ul>
+	<li><a href="https://womack.mn/">English</a></li>
+	<li><a href="https://womack.mn/mn/">Монгол</a></li>
+      </ul>
+    </section>
+
+
+<section id=content>
+  <h1> unfinished conversations </h1>
+
+  <div id=date>
+    <time>2026-12-12</time>
+  </div>
+
+  <div class="entry-content">
+    <p>It has been a while since I cried as much as I did yesterday. Actually, the waterworks haven&rsquo;t really stopped while I&rsquo;m writing this.</p>
+<p>I had just mentioned Sarah Chihaya&rsquo;s <a href="https://www.penguinrandomhouse.com/books/714768/bibliophobia-by-sarah-chihaya/"><em>Bibliophobia</em></a> in my <a href="https://womack.mn/posts/acquisitions/">&ldquo;acquisitions&rdquo; post</a> of December 2, a work that I like so much that is going to be one of only 20 English-language books that I keep for the long term.</p>
+<p>Then I read on December 11 that Chihaya had died, taking her life on December 10 in the face of a disabling terminal illness, at the age of 44. This was a terrible and painful shock to me, and a tragically early loss of a great talent. The beautifully written <a href="https://www.nytimes.com/2026/12/10/nyregion/sarah-chihaya-art-illness-death.html">New York Times article about her final days</a> by <a href="https://annakode.com">Anna Kodé</a> has elicited sympathetic reactions. Readers of the article who were not familiar with her work were moved by her bravery and dignity, up to and including those wishing her &ldquo;bon voyage&rdquo; and &ldquo;r.i.p.&rdquo;, words that do not accord with my beliefs in the slightest. Humans in the public eye can and are sometimes treated as entertainment, whether as the substitute for a sad movie, or fodder for commentary (which my writing here is veering perilously close to). I do not feel that I can know anything about Sarah Chihaya as an individual, nor do I presume to, while still honoring her memory.</p>
+<p>My shock and sadness is of a different nature. Upon reading the news, I felt a personal loss, that I (and the world) would be deprived of additional Chihaya books, although there will be one posthumous volume, <a href="https://www.amazon.com/Incomplete-Works-Memoir-Sarah-Chihaya/dp/B0HTSRMJM9/ref=tmm_hrd_swatch_0"><em>Incomplete Works</em></a>. I should note here that my in-progress story &ldquo;Œuvre inachevée&rdquo; was already conceived prior to finding out about Chihaya&rsquo;s title and has no relation to her work and its brilliant naming.</p>
+<p>Obviously, the loss that I am feeling is minor compared to those who knew Chihaya personally, but it causes me to reflect all the same. The quotes from Chihaya in the NYT article are significant and inspirational. [I will quote extensively from the article in what follows.]</p>
+<blockquote>
+<p>Chihaya now faced a deadline for seeking and making meaning in her life. How would she spend it?</p>
+<p>“It seemed very clear,” she told me, “that you should just keep doing what you’ve always been doing and what’s always made you feel alive.”</p>
+<p>Well, one of the things that has made <em>me</em> feel alive are those conversations that still remain unfinished, that expand in the imagination.</p>
+</blockquote>
+<p>And further&hellip;</p>
+<blockquote>
+<p>“Part of the challenge of this has been to accept that there was no real symbolic value to this, and that life itself is always just kind of random,” Chihaya told me, adding: “Most of us just kind of live and die, and we shouldn’t feel the need to make meaning out of our lives. I think that the most meaningful thing is the people that you know and the experiences you share with them.”</p>
+</blockquote>
+<p>I can&rsquo;t add anything to that other than that Chihaya&rsquo;s reflections in the face of death are words to live by (better than Toulouse-Lautrec&rsquo;s dying words for example - look it up!). Chihaya received her diagnosis only in March of this year, yet another powerful reminder that we are not guaranteed anything and that a few months or less can change everything.</p>
+<blockquote>
+<p>“There’s always more to write” Ms. Chihaya concluded as she wrapped up “Incomplete Works.” “There’s always more to say. I will never be done, and neither will you.”</p>
+<p>These ideas reminded her of an old “Garfield” comic strip in which Garfield, the irritable and gluttonous cat who is the main character of the widely syndicated column by Jim Davis, notices that his surroundings are oddly tidy, devoid of the usual layer of cat hair. To remedy the situation, she recalled, he pulls out a clump of his fur and scatters it about.</p>
+<p>“Not the most appealing portrait of self,” she wrote, “but I can’t think of a better metaphor.”</p>
+<p>She added: “I’ve left traces of myself in people and places I don’t even remember meeting or visiting, and I just have to trust that they’ll stay there. Someday someone will notice a mysterious hair stuck to their trouser leg or floating in the air and ask, confused, ‘Is there a cat?’”</p>
+</blockquote>
+<p>Never done&hellip;more to write&hellip;leave a trace of myself&hellip;is there a cat?</p>
+<p>I see my own personality reflected in this most succinct expression.</p>
+<p>Chihaya&rsquo;s fantastic essay, <a href="https://www.vulture.com/article/death-scene-little-women-beth-march.html">&ldquo;The Death Scene I Was Ashamed to Cry About&rdquo;</a>, on her own death and diagnois as reflected in art is another way that one can reflect and mourn her passing. Something I&rsquo;m not ashamed to cry about.</p>
+<blockquote>
+<p>This kind of earnestness, though, is embarrassing not because it’s fake but because it allows itself to approach the real. It’s trying so hard to get there, but it doesn’t, exactly. The imitation of sadness cannot get all the way there; it cannot capture the cruel randomness of death. That sometimes people just die: not as an ironically fitting punishment, not as a judgment, not as a literary device. It’s not fair. It’s not appropriate. People just die.</p>
+</blockquote>
+<p>That is a quote from Chihaya&rsquo;s aforementioned essay. This is far from the only brilliant insight there. I urge you to read it, but keep a box of tissues close at hand.</p>
+<p>As a final example of Chihaya&rsquo;s appeal to me, take this quote from the NYT article.</p>
+<blockquote>
+<p>“Friendship and reading take time,” she wrote, “but I tend to be pushy with both.”</p>
+</blockquote>
+<p>How I sympathize with this view! As a writer, Chihaya has always been full of these nuggets that can be carried around in the mind, providing consolation and insight as needed. Since one day it will all end, all I can do is chase after those things that make me feel alive, trying to finish the unfinished conversations, completing the unfinished works, doing the things it is worth being pushy for. There is regret and pain over the unfinished in life no matter what, but what is worse is the regret and pain over not trying, not being pushy. I look forward to receiving my copy of <em>Incomplete Works</em> in May 2027 and reflecting then on the prior year.</p>
+
+  </div>
+
+  <div id=links>
+    
+      <a class="basic-alignment left" href="https://womack.mn/posts/sublimation/">&laquo; sublimation</a>
+    
+    
+  </div>
+</section>
+
+        </div>
+
+      </div>
+
+      <div id="footer">
+	<p>Хэрвээ чи сурахаар шулуудсан бол,</br>
+	   хэн ч чамайг зогсоож чадахгүй</p>
+        <p>Copyright 2026 by Ryan Womack, all rights reserved</p>
+      </div>
+    </div>
+    </br>
+        </br>
+            </br>
+                </br>
+                    </br>
+                        </br>
+  </body>
+</html>
+
